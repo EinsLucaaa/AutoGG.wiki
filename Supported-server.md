@@ -1,6 +1,6 @@
 ### Supported server
 
-We officially supported all round based MiniGames on all servers listed below and the languages English and German.
+We officially supported (the most) round based MiniGames on all servers listed below and the languages English and German.
 
 * GommeHD (gommehd.net, gommehd.de)
 * AntiAC (antiac.net, antiac.eu, antiac.de, antiac.us)
