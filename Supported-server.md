@@ -7,6 +7,6 @@ We officially support (the most) round based MiniGames on all servers listed bel
 * MCCIsland (mccisland.net)
 * NeruxVace (neruxvace.de, neruxvace.net, nerux.net, thevace.net, neruxvase.net, neruxvase.de)
 * Cytooxien (cytooxien.de, cytooxien.net)
-* SkyDinse (skydinse.de, skydinse.tk, skydinse.net)
+* Skydinse (skydinse.de, skydinse.tk, skydinse.net)
 * StayMC (staymc.net)
 * CafeStube (cafestu.be)
