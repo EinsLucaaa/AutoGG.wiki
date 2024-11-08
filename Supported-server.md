@@ -10,3 +10,4 @@ We officially support (the most) round based MiniGames on all servers listed bel
 * Skydinse (skydinse.de, skydinse.tk, skydinse.net)
 * StayMC (staymc.net)
 * CafeStube (cafestu.be)
+* Hypixel (hypixel.net)
