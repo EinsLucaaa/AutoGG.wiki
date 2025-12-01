@@ -11,3 +11,4 @@ We officially support (the most) round based MiniGames on all servers listed bel
 * StayMC (staymc.net)
 * CafeStube (cafestu.be)
 * Hypixel (hypixel.net)
+* PrimeBlocks (primeblocks.net)
